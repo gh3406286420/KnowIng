@@ -21,6 +21,16 @@
 - **进度管理** — 一键重置所有进度 + 右键单题重置 + "会了"标记
 - **桌面 EXE** — PyInstaller 打包，Edge WebView2 无边框窗口
 
+### 截图
+
+| 刷题界面 | AI 问答 | AI 提取 |
+|:--------:|:-------:|:-------:|
+| ![题目界面](static/题目界面.png) | ![AI问答](static/AI问答.png) | ![AI提取](static/AI提取.png) |
+
+| 题库列表 | 题库管理 | 收藏系统 |
+|:--------:|:--------:|:--------:|
+| ![题库](static/题库.png) | ![题库界面](static/题库界面.png) | ![收藏界面](static/收藏界面.png) |
+
 ### 技术栈
 
 | 层     | 技术                                |
@@ -100,6 +110,16 @@ A local practice tool built with Vue 3 + FastAPI, featuring AI Q&A and intellige
 - **Dark / Light Mode** — CSS variables + localStorage persistence
 - **Progress Management** — One-click reset all progress + right-click single-question reset + "Mastered" toggle
 - **Desktop EXE** — PyInstaller + Edge WebView2 app window (no toolbar)
+
+### Screenshots
+
+| Practice | AI Q&A | AI Extraction |
+|:--------:|:-------:|:-------:|
+| ![题目界面](static/题目界面.png) | ![AI问答](static/AI问答.png) | ![AI提取](static/AI提取.png) |
+
+| Question Bank List | Question Bank Management | Collection |
+|:--------:|:--------:|:--------:|
+| ![题库](static/题库.png) | ![题库界面](static/题库界面.png) | ![收藏界面](static/收藏界面.png) |
 
 ### Tech Stack
 
